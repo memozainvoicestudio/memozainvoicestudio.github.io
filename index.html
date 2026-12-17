@@ -1,0 +1,762 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Memoza Invoice Studio — Offline Invoice, Quotation, Cash Book &amp; Receipt Maker</title>
+  <meta name="description" content="Create 300 DPI print-ready invoices, quotations, and 58mm thermal receipts offline on Android. Built for both Business &amp; Shop owners and Freelancers with 103+ templates, Cash Book, Payment Reminders, and optional encrypted Google Cloud Sync.">
+  <meta name="theme-color" content="#0b192c">
+  <link rel="icon" type="image/png" href="assets/img/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+  <!-- Sticky Navigation -->
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand-link">
+        <img src="assets/img/brand-logo.png" alt="Memoza Invoice Studio Logo" class="brand-logo">
+        <span>Memoza Invoice Studio</span>
+      </a>
+
+      <nav aria-label="Primary Navigation">
+        <ul class="nav-links">
+          <li><a href="#workspaces">Workspaces</a></li>
+          <li><a href="#app-tour">Features</a></li>
+          <li><a href="#customization">Customize Studio</a></li>
+          <li><a href="#templates">Templates</a></li>
+          <li><a href="#faq">FAQ</a></li>
+          <li><a href="privacy.html">Privacy</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="#download" class="play-pill">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M3.6 1.8c-.4.4-.6 1-.6 1.8v16.8c0 .8.2 1.4.6 1.8l.1.1 9.4-9.4v-.2L3.7 1.7l-.1.1zm12.5 13.7l-3-3v-.2l3-3 .1.1 3.6 2.1c1 .6 1 1.6 0 2.2l-3.6 2-.1.1zM4.9 22.8l9.8-5.6-2.9-2.9-6.9 8.5zm0-21.6l6.9 8.5 2.9-2.9-9.8-5.6z"/>
+          </svg>
+          <span>Coming Soon</span>
+        </a>
+      </div>
+
+      <button type="button" class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle Menu" aria-expanded="false">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+          <line x1="3" y1="6" x2="21" y2="6"></line>
+          <line x1="3" y1="12" x2="21" y2="12"></line>
+          <line x1="3" y1="18" x2="21" y2="18"></line>
+        </svg>
+      </button>
+    </div>
+
+    <div class="mobile-drawer" id="mobileDrawer">
+      <ul>
+        <li><a href="#workspaces">Workspaces</a></li>
+        <li><a href="#app-tour">App Features</a></li>
+        <li><a href="#customization">Customize Studio</a></li>
+        <li><a href="#templates">300 DPI Templates</a></li>
+        <li><a href="#faq">FAQ</a></li>
+        <li><a href="privacy.html">Privacy Policy</a></li>
+        <li><a href="terms.html">Terms of Service</a></li>
+      </ul>
+      <a href="#download" class="btn btn-primary" style="width: 100%;">Coming Soon on Google Play</a>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <div class="eyebrow">
+            <span>Android App</span>
+            <span>&bull;</span>
+            <span>Business &amp; Freelancer Studio</span>
+          </div>
+          <h1 class="hero-title">
+            Studio-Grade Invoices, Quotations &amp; <span class="accent">Cash Book</span>. Built Offline-First.
+          </h1>
+          <p class="hero-lead">
+            Design 300 DPI print-ready A4, US Letter, and 58mm thermal receipts in seconds. Switch seamlessly between <strong>Business &amp; Shop</strong> and <strong>Freelancer</strong> workspaces, track cash flow, and follow up on due invoices via 1-tap WhatsApp or Email.
+          </p>
+
+          <div class="hero-cta-row">
+            <a href="#download" class="play-pill-badge">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="#38bdf8" aria-hidden="true">
+                <path d="M3.6 1.8c-.4.4-.6 1-.6 1.8v16.8c0 .8.2 1.4.6 1.8l.1.1 9.4-9.4v-.2L3.7 1.7l-.1.1zm12.5 13.7l-3-3v-.2l3-3 .1.1 3.6 2.1c1 .6 1 1.6 0 2.2l-3.6 2-.1.1zM4.9 22.8l9.8-5.6-2.9-2.9-6.9 8.5zm0-21.6l6.9 8.5 2.9-2.9-9.8-5.6z"/>
+              </svg>
+              <div>
+                <small>Coming Soon on</small>
+                <strong>Google Play</strong>
+              </div>
+            </a>
+            <a href="#templates" class="btn btn-secondary">Browse 300 DPI Samples</a>
+          </div>
+
+          <div class="hero-metrics">
+            <div class="hero-metric">
+              <strong>103+</strong>
+              <span>Invoice &amp; Receipt Styles</span>
+            </div>
+            <div class="hero-metric">
+              <strong>300 DPI</strong>
+              <span>Lossless PNG &amp; Print PDF</span>
+            </div>
+            <div class="hero-metric">
+              <strong>2 Modes</strong>
+              <span>Shop POS &amp; Freelancer</span>
+            </div>
+            <div class="hero-metric">
+              <strong>Zero Ads</strong>
+              <span>Private &amp; Offline Ready</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-stage">
+          <div class="floating-doc floating-doc-a4" data-zoom data-caption="Executive Chevron A4 — Paid Stamp &amp; QR Ready (300 DPI Export)">
+            <img src="assets/img/sample-executive-chevron-paid.png" alt="Executive Chevron A4 Invoice Sample">
+            <span class="floating-doc-tag">A4 / Letter • 300 DPI</span>
+          </div>
+
+          <div class="phone-frame">
+            <img src="assets/img/ui-home-dashboard.jpg" alt="Memoza Invoice Studio Home Dashboard showing KPI cards and profit chart">
+          </div>
+
+          <div class="floating-doc floating-doc-thermal" data-zoom data-caption="58mm Thermal POS Receipt — Crisp Line Items &amp; Barcode">
+            <img src="assets/img/sample-thermal-58mm.png" alt="58mm Thermal Receipt Sample">
+            <span class="floating-doc-tag">58mm POS</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Trust Strip -->
+    <section class="trust-strip" aria-label="Core Capabilities">
+      <div class="container trust-items">
+        <div class="trust-item"><span class="trust-dot"></span><span>Works 100% Offline</span></div>
+        <div class="trust-item"><span class="trust-dot"></span><span>Encrypted Google Cloud Sync</span></div>
+        <div class="trust-item"><span class="trust-dot"></span><span>A4, US Letter &amp; 58mm POS</span></div>
+        <div class="trust-item"><span class="trust-dot"></span><span>1-Tap WhatsApp &amp; Email</span></div>
+        <div class="trust-item"><span class="trust-dot"></span><span>No Ads, No Data Selling</span></div>
+      </div>
+    </section>
+
+    <!-- Dual Workspaces Section -->
+    <section class="section" id="workspaces">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">Two Dedicated Workspaces</span>
+          <h2 class="section-title">One Studio Built for Both Retail Shops &amp; Freelancers</h2>
+          <p class="section-subtitle">
+            Keep separate branding, payout QR details, numbering, and smart terminology for your store counter and your independent consulting work.
+          </p>
+        </div>
+
+        <div class="modes-grid">
+          <article class="mode-card">
+            <div>
+              <span class="mode-badge mode-badge-business">Business &amp; Shop Mode</span>
+              <h3>Retail, Wholesale, POS &amp; Quotations</h3>
+              <p>Built for stores, distributors, service centers, and teams issuing daily bills, quotations, and 58mm thermal receipts.</p>
+              <ul class="check-list">
+                <li>Camera &amp; USB barcode scanner item lookup</li>
+                <li>Saved product catalog with purchase cost &amp; gross profit tracking</li>
+                <li>58mm Thermal POS receipts alongside A4 &amp; US Letter PDFs</li>
+                <li>Stock-friendly Cash Book In/Out ledger &amp; tax/shipping support</li>
+              </ul>
+            </div>
+            <div class="mode-preview" data-zoom data-caption="Business &amp; Shop Mode — Executive Chevron with Due Badge &amp; Bank QR">
+              <img src="assets/img/sample-executive-chevron-due.png" alt="NovaTech Mart Business Mode Invoice Sample" loading="lazy">
+              <div class="mode-preview-caption">
+                <span>Sample: NovaTech Mart (MI-1006)</span>
+                <span>Tap to Zoom</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="mode-card">
+            <div>
+              <span class="mode-badge mode-badge-freelancer">Freelancer Studio Mode</span>
+              <h3>Designers, Developers &amp; Global Consultants</h3>
+              <p>Tailored layouts for milestone billing, retainers, hourly projects, and international payouts with Payoneer, Wise, or bank QR.</p>
+              <ul class="check-list">
+                <li>Dedicated freelancer studio profile, title &amp; signature label</li>
+                <li>Partial paid tracking with exact Remaining Balance highlight</li>
+                <li>Clean milestone terms, project notes &amp; Payoneer/Bank QR block</li>
+                <li>Multi-currency support with automatic locale formatting</li>
+              </ul>
+            </div>
+            <div class="mode-preview" data-zoom data-caption="Freelancer Studio Mode — Sidebar Rail with Partial Paid &amp; Payoneer QR">
+              <img src="assets/img/sample-freelancer-sidebar.png" alt="Alex Morgan Studio Freelancer Mode Invoice Sample" loading="lazy">
+              <div class="mode-preview-caption">
+                <span>Sample: Alex Morgan Studio (FL-1001)</span>
+                <span>Tap to Zoom</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- App Walkthrough Section -->
+    <section class="section section-alt" id="app-tour">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">Inside the App</span>
+          <h2 class="section-title">Everything You Need From Billing to Collection</h2>
+          <p class="section-subtitle">
+            Explore real Android screens from Memoza Invoice Studio—from live revenue KPIs to Cash Book and smart overdue follow-ups.
+          </p>
+        </div>
+
+        <div class="showcase-layout">
+          <div class="tab-stack" role="tablist" aria-label="App Feature Screens">
+            <button type="button" class="feature-tab active app-tour-tab" role="tab" aria-selected="true"
+              data-img="assets/img/ui-home-dashboard.jpg"
+              data-alt="Home Dashboard KPIs and Revenue"
+              data-caption="Home Dashboard — Instant Revenue, Net Profit, Cash Balance &amp; Outstanding Receivables">
+              <div class="feature-tab-title">
+                <span>Live Business KPIs &amp; Revenue Pulse</span>
+                <span class="feature-tab-tag">Home</span>
+              </div>
+              <p>See paid revenue, gross profit margin, net cash flow, and unpaid receivables at a glance with weekly &amp; monthly comparisons.</p>
+            </button>
+
+            <button type="button" class="feature-tab app-tour-tab" role="tab" aria-selected="false"
+              data-img="assets/img/ui-analytics.jpg"
+              data-alt="Top Products Profit and Invoice Pipeline"
+              data-caption="Analytics — Top Performing Products &amp; Invoice Collection Pipeline">
+              <div class="feature-tab-title">
+                <span>Top Products &amp; Invoice Pipeline</span>
+                <span class="feature-tab-tag">Analytics</span>
+              </div>
+              <p>Spot your highest-profit products or services and track Paid vs. Due vs. Partial bills in one visual pipeline.</p>
+            </button>
+
+            <button type="button" class="feature-tab app-tour-tab" role="tab" aria-selected="false"
+              data-img="assets/img/ui-editor.jpg"
+              data-alt="Fast Invoice Editor with Barcode and Saved Items"
+              data-caption="Smart Editor — Saved Items, On-Device Barcode Scan &amp; Auto Totals">
+              <div class="feature-tab-title">
+                <span>Fast Invoice &amp; Quotation Editor</span>
+                <span class="feature-tab-tag">Editor</span>
+              </div>
+              <p>Add saved catalog items, scan barcodes with your camera, apply discounts, taxes, or shipping, and preview before saving.</p>
+            </button>
+
+            <button type="button" class="feature-tab app-tour-tab" role="tab" aria-selected="false"
+              data-img="assets/img/ui-cashbook.jpg"
+              data-alt="Cash Book In and Out Ledger"
+              data-caption="Cash Book — Automatic Sales Entries &amp; Expense Tracking">
+              <div class="feature-tab-title">
+                <span>Integrated Cash Book Ledger</span>
+                <span class="feature-tab-tag">Ledger</span>
+              </div>
+              <p>Monitor real-time Net Balance, Total In, and Total Out with automatic invoice payment logging plus manual expense entries.</p>
+            </button>
+
+            <button type="button" class="feature-tab app-tour-tab" role="tab" aria-selected="false"
+              data-img="assets/img/ui-reminders.jpg"
+              data-alt="Payment and Quotation Follow-up Reminders"
+              data-caption="Smart Reminders — Overdue Alerts with 1-Tap WhatsApp &amp; Email Follow-up">
+              <div class="feature-tab-title">
+                <span>Smart Payment &amp; Quote Reminders</span>
+                <span class="feature-tab-tag">Reminders</span>
+              </div>
+              <p>Never miss a follow-up. Track overdue invoices, quotation follow-ups, and custom recurring bills with 1-tap WhatsApp &amp; Email messages.</p>
+            </button>
+
+            <button type="button" class="feature-tab app-tour-tab" role="tab" aria-selected="false"
+              data-img="assets/img/ui-invoices-history.jpg"
+              data-alt="Offline Invoice History and Filters"
+              data-caption="Invoices History — Search by Client, Phone, Document # or Payment Status">
+              <div class="feature-tab-title">
+                <span>Instant Offline History &amp; Filters</span>
+                <span class="feature-tab-tag">History</span>
+              </div>
+              <p>Search any saved invoice, quotation, or receipt offline by client name, number, or Paid/Due/Partial status.</p>
+            </button>
+          </div>
+
+          <div class="stage-card">
+            <div class="stage-phone">
+              <img id="appTourImg" src="assets/img/ui-home-dashboard.jpg" alt="Home Dashboard KPIs and Revenue">
+            </div>
+            <p class="stage-caption" id="appTourCaption">
+              Home Dashboard — Instant Revenue, Net Profit, Cash Balance &amp; Outstanding Receivables
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Customize Studio Section -->
+    <section class="section" id="customization">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">Full Visual Control</span>
+          <h2 class="section-title">Customize Every Pixel Inside Customize Studio</h2>
+          <p class="section-subtitle">
+            Tailor templates, brand colors, typography scale, header layout, logo size, official stamps, and digital signatures with live instant preview.
+          </p>
+        </div>
+
+        <div class="showcase-layout reverse">
+          <div class="stage-card">
+            <div class="stage-phone">
+              <img id="studioTourImg" src="assets/img/ui-studio-templates.jpg" alt="Customize Studio Template Picker" loading="lazy">
+            </div>
+            <p class="stage-caption" id="studioTourCaption">
+              103+ Curated Templates — Switch between Universal Clean &amp; Industry Style Presets
+            </p>
+          </div>
+
+          <div class="tab-stack" role="tablist" aria-label="Customize Studio Controls">
+            <button type="button" class="feature-tab active studio-tab" role="tab" aria-selected="true"
+              data-img="assets/img/ui-studio-templates.jpg"
+              data-alt="Customize Studio Template Picker"
+              data-caption="103+ Curated Templates — Switch between Universal Clean &amp; Industry Style Presets">
+              <div class="feature-tab-title">
+                <span>103+ Industry &amp; Universal Templates</span>
+                <span class="feature-tab-tag">Templates</span>
+              </div>
+              <p>Filter by Recommend, Ledger, Personas, or Simple—and toggle between Universal Clean labels or industry-specific styling.</p>
+            </button>
+
+            <button type="button" class="feature-tab studio-tab" role="tab" aria-selected="false"
+              data-img="assets/img/ui-studio-color.jpg"
+              data-alt="Customize Studio Color Picker and Alpha"
+              data-caption="Custom Brand Palette — Pick Presets, Full Color Wheel &amp; Alpha Opacity">
+              <div class="feature-tab-title">
+                <span>Brand Colors &amp; Transparency Control</span>
+                <span class="feature-tab-tag">Color</span>
+              </div>
+              <p>Match your brand identity in one tap using curated swatches, a full custom color wheel, and fine alpha opacity.</p>
+            </button>
+
+            <button type="button" class="feature-tab studio-tab" role="tab" aria-selected="false"
+              data-img="assets/img/ui-studio-typography.jpg"
+              data-alt="Customize Studio Font Style and Sizing"
+              data-caption="Typography Studio — 5+ Font Families &amp; Independent S/M/L/XL Scaling">
+              <div class="feature-tab-title">
+                <span>Fonts &amp; Precision Size Scaling</span>
+                <span class="feature-tab-tag">Font &amp; Space</span>
+              </div>
+              <p>Choose from Sans, Jakarta, Outfit, Serif, or Playfair Display and resize Titles, Info, Client, and Items independently (S–XL).</p>
+            </button>
+
+            <button type="button" class="feature-tab studio-tab" role="tab" aria-selected="false"
+              data-img="assets/img/ui-studio-options.jpg"
+              data-alt="Customize Studio Header Layout and Document Title"
+              data-caption="Flexible Document Options — Page Size, Split/Centered/Flipped Headers &amp; Document Titles">
+              <div class="feature-tab-title">
+                <span>Page Size, Header Layout &amp; Titles</span>
+                <span class="feature-tab-tag">Options</span>
+              </div>
+              <p>Switch between A4, Letter, or Thermal, mirror headers (Split, Centered, Flipped), and label as Invoice, Cash Memo, or Tax Invoice.</p>
+            </button>
+
+            <button type="button" class="feature-tab studio-tab" role="tab" aria-selected="false"
+              data-img="assets/img/ui-studio-logo.jpg"
+              data-alt="Customize Studio Logo Toggle and Size"
+              data-caption="Shop Logo &amp; Watermark — Zero-Permission Picker with S/M/L/XL Sizing">
+              <div class="feature-tab-title">
+                <span>Logo Scaling &amp; Background Watermark</span>
+                <span class="feature-tab-tag">Logo</span>
+              </div>
+              <p>Upload your company logo via Android's Photo Picker and resize it from S to XL, with optional subtle document watermark.</p>
+            </button>
+
+            <button type="button" class="feature-tab studio-tab" role="tab" aria-selected="false"
+              data-img="assets/img/ui-studio-stamp.jpg"
+              data-alt="Customize Studio Paid and Official Stamps"
+              data-caption="Digital Stamps — Classic PAID &amp; Official Seals with Custom Ink Colors">
+              <div class="feature-tab-title">
+                <span>Paid Stamps &amp; Official Seals</span>
+                <span class="feature-tab-tag">Stamp</span>
+              </div>
+              <p>Apply Classic PAID stamps or Official Seals with date stamping in Red, Green, Blue, Purple, or Navy ink.</p>
+            </button>
+
+            <button type="button" class="feature-tab studio-tab" role="tab" aria-selected="false"
+              data-img="assets/img/ui-studio-signature.jpg"
+              data-alt="Customize Studio Signature Drawer"
+              data-caption="Handwritten Digital Signatures — Draw Once &amp; Reuse on Every Export">
+              <div class="feature-tab-title">
+                <span>Reusable Authorized Signatures</span>
+                <span class="feature-tab-tag">Signature</span>
+              </div>
+              <p>Sign right on your screen, store multiple signatures, and customize the signature title for your business or studio.</p>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 300 DPI Sample Gallery -->
+    <section class="section section-alt" id="templates">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">300 DPI Real Output Showcase</span>
+          <h2 class="section-title">Pixel-Sharp PNG &amp; Print-Ready PDF Exports</h2>
+          <p class="section-subtitle">
+            Every sample below was exported directly from Memoza Invoice Studio at 300 DPI. Click any document to inspect full-resolution crispness.
+          </p>
+        </div>
+
+        <div class="filter-pills" role="group" aria-label="Filter Document Samples">
+          <button type="button" class="filter-pill active" data-filter="all">All Samples (10)</button>
+          <button type="button" class="filter-pill" data-filter="business">Business A4 &amp; Letter</button>
+          <button type="button" class="filter-pill" data-filter="freelancer">Freelancer</button>
+          <button type="button" class="filter-pill" data-filter="quotation">Quotations</button>
+          <button type="button" class="filter-pill" data-filter="thermal">58mm Thermal POS</button>
+        </div>
+
+        <div class="gallery-grid">
+          <article class="template-card" data-category="freelancer">
+            <div class="template-thumb" data-zoom data-caption="Freelancer Sidebar Rail — Partial Paid + Payoneer QR (A4 300 DPI)">
+              <img src="assets/img/sample-freelancer-sidebar.png" alt="Freelancer Sidebar Rail Invoice Sample" loading="lazy">
+              <span class="zoom-hint">Zoom</span>
+            </div>
+            <div class="template-meta">
+              <div class="template-meta-top">
+                <h3>Freelancer Sidebar Rail</h3>
+                <span class="paper-tag">A4 • Partial</span>
+              </div>
+              <p>Modern blue sidebar accent with Payoneer QR block and Remaining Balance summary.</p>
+            </div>
+          </article>
+
+          <article class="template-card" data-category="business">
+            <div class="template-thumb" data-zoom data-caption="Executive Chevron Navy &amp; Gold — Balance Due + Bank QR (Letter 300 DPI)">
+              <img src="assets/img/sample-executive-chevron-due.png" alt="Executive Chevron Due Invoice Sample" loading="lazy">
+              <span class="zoom-hint">Zoom</span>
+            </div>
+            <div class="template-meta">
+              <div class="template-meta-top">
+                <h3>Executive Chevron (Due)</h3>
+                <span class="paper-tag">Letter • DUE</span>
+              </div>
+              <p>High-contrast dark header with gold rule, watermark seal, and scan-to-pay QR.</p>
+            </div>
+          </article>
+
+          <article class="template-card" data-category="business">
+            <div class="template-thumb" data-zoom data-caption="Executive Chevron Navy &amp; Gold — Official PAID Stamp (A4 300 DPI)">
+              <img src="assets/img/sample-executive-chevron-paid.png" alt="Executive Chevron Paid Invoice Sample" loading="lazy">
+              <span class="zoom-hint">Zoom</span>
+            </div>
+            <div class="template-meta">
+              <div class="template-meta-top">
+                <h3>Executive Chevron (Paid)</h3>
+                <span class="paper-tag">A4 • PAID</span>
+              </div>
+              <p>Clean settled layout featuring dated green PAID stamp and authorized signature.</p>
+            </div>
+          </article>
+
+          <article class="template-card" data-category="business">
+            <div class="template-thumb" data-zoom data-caption="Prism Corner Navy &amp; Gold — Payment Due + QR (Letter 300 DPI)">
+              <img src="assets/img/sample-prism-corner-due.png" alt="Prism Corner Invoice Sample" loading="lazy">
+              <span class="zoom-hint">Zoom</span>
+            </div>
+            <div class="template-meta">
+              <div class="template-meta-top">
+                <h3>Prism Corner Accent</h3>
+                <span class="paper-tag">Letter • DUE</span>
+              </div>
+              <p>Geometric corner framing paired with clean tabular billing and QR payment box.</p>
+            </div>
+          </article>
+
+          <article class="template-card" data-category="business">
+            <div class="template-thumb" data-zoom data-caption="Circuit Ledger Grid — Paid Status &amp; Stamp (A4 300 DPI)">
+              <img src="assets/img/sample-ledger-grid-paid.png" alt="Circuit Ledger Grid Paid Sample" loading="lazy">
+              <span class="zoom-hint">Zoom</span>
+            </div>
+            <div class="template-meta">
+              <div class="template-meta-top">
+                <h3>Circuit Ledger Grid (Paid)</h3>
+                <span class="paper-tag">A4 • PAID</span>
+              </div>
+              <p>Technical grid motif with crisp striped line items and stamped settlement.</p>
+            </div>
+          </article>
+
+          <article class="template-card" data-category="business">
+            <div class="template-thumb" data-zoom data-caption="Circuit Ledger Grid — Balance Due + Bank QR (A4 300 DPI)">
+              <img src="assets/img/sample-ledger-grid-due.png" alt="Circuit Ledger Grid Due Sample" loading="lazy">
+              <span class="zoom-hint">Zoom</span>
+            </div>
+            <div class="template-meta">
+              <div class="template-meta-top">
+                <h3>Circuit Ledger Grid (Due)</h3>
+                <span class="paper-tag">A4 • DUE</span>
+              </div>
+              <p>Detailed itemized breakdown with due-date tracking and instant bank transfer QR.</p>
+            </div>
+          </article>
+
+          <article class="template-card" data-category="quotation business">
+            <div class="template-thumb" data-zoom data-caption="Quotation Ledger Grid — Formal Price Quote (A4 300 DPI)">
+              <img src="assets/img/sample-quotation-ledger.png" alt="Quotation Ledger Grid Sample" loading="lazy">
+              <span class="zoom-hint">Zoom</span>
+            </div>
+            <div class="template-meta">
+              <div class="template-meta-top">
+                <h3>Quotation Ledger</h3>
+                <span class="paper-tag">A4 • QUOTE</span>
+              </div>
+              <p>Structured proposal &amp; price estimate with 15-day validity and client approval sign-off.</p>
+            </div>
+          </article>
+
+          <article class="template-card" data-category="business">
+            <div class="template-thumb" data-zoom data-caption="Emerald Diagonal Banner — Settled Invoice (Letter 300 DPI)">
+              <img src="assets/img/sample-emerald-diagonal.png" alt="Emerald Diagonal Invoice Sample" loading="lazy">
+              <span class="zoom-hint">Zoom</span>
+            </div>
+            <div class="template-meta">
+              <div class="template-meta-top">
+                <h3>Emerald Diagonal Banner</h3>
+                <span class="paper-tag">Letter • PAID</span>
+              </div>
+              <p>Fresh emerald diagonal header ideal for eco brands, retail, and electronics.</p>
+            </div>
+          </article>
+
+          <article class="template-card" data-category="business">
+            <div class="template-thumb" data-zoom data-caption="Crimson Obsidian Diagonal — Bold Enterprise Style (Letter 300 DPI)">
+              <img src="assets/img/sample-crimson-diagonal.png" alt="Crimson Obsidian Diagonal Invoice Sample" loading="lazy">
+              <span class="zoom-hint">Zoom</span>
+            </div>
+            <div class="template-meta">
+              <div class="template-meta-top">
+                <h3>Crimson Obsidian Diagonal</h3>
+                <span class="paper-tag">Letter • PAID</span>
+              </div>
+              <p>High-impact dark crimson header engineered for standout brand presence.</p>
+            </div>
+          </article>
+
+          <article class="template-card" data-category="thermal business">
+            <div class="template-thumb" data-zoom data-caption="58mm Thermal POS Receipt — FreshMart Express (300 DPI PNG)">
+              <img src="assets/img/sample-thermal-58mm.png" alt="58mm Thermal POS Receipt Sample" loading="lazy">
+              <span class="zoom-hint">Zoom</span>
+            </div>
+            <div class="template-meta">
+              <div class="template-meta-top">
+                <h3>58mm Thermal POS Receipt</h3>
+                <span class="paper-tag">58mm • POS</span>
+              </div>
+              <p>Ultra-crisp monospace thermal receipt layout built for fast retail checkout counters.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Architecture, Sync & Privacy Edge -->
+    <section class="section section-dark" id="privacy-highlights">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">Privacy &amp; Architecture</span>
+          <h2 class="section-title">Offline-First Speed With Private Cloud Sync</h2>
+          <p class="section-subtitle">
+            Start immediately in Guest Mode on your device, or connect your Google account to sync seamlessly across Android and Windows.
+          </p>
+        </div>
+
+        <div class="specs-grid">
+          <div class="spec-card">
+            <div class="spec-icon">01</div>
+            <h3>Guest Mode &amp; Local SQLite</h3>
+            <p>Create, preview, and export invoices with zero login required. All records stay safely stored locally on your device via Room SQLite.</p>
+          </div>
+
+          <div class="spec-card">
+            <div class="spec-icon">02</div>
+            <h3>Encrypted Cross-Device Sync</h3>
+            <p>Sign in with Google anytime to back up and sync invoices, clients, items, cashbook entries, logos, stamps, and QR images across Android &amp; Windows.</p>
+          </div>
+
+          <div class="spec-card">
+            <div class="spec-icon">03</div>
+            <h3>On-Device Barcode &amp; QR</h3>
+            <p>Camera barcode scanning runs 100% on-device via ML Kit—images never leave your phone. Payment QR codes are generated completely offline.</p>
+          </div>
+
+          <div class="spec-card">
+            <div class="spec-icon">04</div>
+            <h3>Zero Ads, Zero Tracking</h3>
+            <p>No ad networks, no cross-app behavioral trackers, and no data selling. Your financial records belong strictly to your workspace.</p>
+          </div>
+
+          <div class="spec-card">
+            <div class="spec-icon">05</div>
+            <h3>Smart Local Reminders</h3>
+            <p>Configure Quiet Hours, daily morning digests, advance due alerts, and smart overdue escalation cadences without annoying spam.</p>
+          </div>
+
+          <div class="spec-card">
+            <div class="spec-icon">06</div>
+            <h3>One-Tap Account Deletion</h3>
+            <p>Stay in complete control: delete your Google Cloud account and every synced record anytime directly inside Settings &rarr; App &amp; Data.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="section" id="faq">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">Frequently Asked Questions</span>
+          <h2 class="section-title">Everything You Want to Know</h2>
+        </div>
+
+        <div class="faq-list">
+          <div class="faq-item open">
+            <button type="button" class="faq-trigger" aria-expanded="true">
+              <span>Does Memoza Invoice Studio work completely offline?</span>
+              <span class="faq-plus">+</span>
+            </button>
+            <div class="faq-panel">
+              Yes. You can create invoices, quotations, receipts, manage clients and items, record Cash Book entries, generate QR payment blocks, and export 300 DPI PNGs or PDFs completely offline. Internet is only needed if you choose to sync backups with your Google account or share files externally.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span>Can I use it for both my retail shop and freelance work?</span>
+              <span class="faq-plus">+</span>
+            </button>
+            <div class="faq-panel">
+              Yes! Settings includes a dedicated Workspace Mode switcher for <strong>Business &amp; Shop</strong> and <strong>Freelancer</strong>. Each mode keeps its own profile, payment/QR setup, terminology, and active template preferences.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span>What export formats and paper sizes are supported?</span>
+              <span class="faq-plus">+</span>
+            </button>
+            <div class="faq-panel">
+              Every document can be shared or saved as a crisp <strong>300 DPI lossless PNG image</strong> (great for instant previews in WhatsApp) or a <strong>print-ready PDF</strong> across <strong>A4</strong>, <strong>US Letter</strong>, and <strong>58mm Thermal POS</strong> paper formats.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span>How is my data stored and can I delete my cloud data?</span>
+              <span class="faq-plus">+</span>
+            </button>
+            <div class="faq-panel">
+              In Guest Mode, data stays strictly on your device. If you sign in with Google, your workspace is isolated privately under your Firebase user account. You can permanently delete your cloud account and all synced records anytime from <strong>Settings &rarr; App &amp; Data &rarr; Delete Account &amp; Cloud Data</strong>, or via our <a href="privacy.html#account-deletion" style="color: var(--brand-primary); font-weight: 600;">Account Deletion instructions</a>.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false">
+              <span>When will the app be available on Google Play?</span>
+              <span class="faq-plus">+</span>
+            </button>
+            <div class="faq-panel">
+              Memoza Invoice Studio is currently preparing for its public Google Play Store launch. For early access inquiries or business feedback, reach us at <a href="mailto:memozainvoicestudio@gmail.com" style="color: var(--brand-primary); font-weight: 600;">memozainvoicestudio@gmail.com</a>.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Final Pre-Launch CTA Banner -->
+    <section class="section" id="download" style="padding-top: 12px;">
+      <div class="container">
+        <div class="cta-banner">
+          <div>
+            <h2>Ready to Upgrade Every Invoice You Send?</h2>
+            <p>Memoza Invoice Studio is launching soon on Google Play—bringing 103+ studio templates, 300 DPI exports, Cash Book, and smart reminders to Android.</p>
+          </div>
+          <div style="display: flex; flex-wrap: wrap; gap: 12px; align-items: center;">
+            <div class="play-pill-badge" aria-label="Coming Soon on Google Play">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="#38bdf8" aria-hidden="true">
+                <path d="M3.6 1.8c-.4.4-.6 1-.6 1.8v16.8c0 .8.2 1.4.6 1.8l.1.1 9.4-9.4v-.2L3.7 1.7l-.1.1zm12.5 13.7l-3-3v-.2l3-3 .1.1 3.6 2.1c1 .6 1 1.6 0 2.2l-3.6 2-.1.1zM4.9 22.8l9.8-5.6-2.9-2.9-6.9 8.5zm0-21.6l6.9 8.5 2.9-2.9-9.8-5.6z"/>
+              </svg>
+              <div>
+                <small>Coming Soon on</small>
+                <strong>Google Play</strong>
+              </div>
+            </div>
+            <a href="mailto:memozainvoicestudio@gmail.com?subject=Memoza%20Invoice%20Studio%20Inquiry" class="btn btn-secondary">Contact Support</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a href="index.html" class="brand-link">
+            <img src="assets/img/brand-logo.png" alt="Memoza Invoice Studio" class="brand-logo">
+            <span>Memoza Invoice Studio</span>
+          </a>
+          <p class="footer-desc">
+            Offline-first invoice, quotation, 58mm thermal receipt, and cash book studio designed for modern businesses and independent freelancers.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Product</h4>
+          <ul>
+            <li><a href="#workspaces">Business &amp; Freelancer Modes</a></li>
+            <li><a href="#app-tour">App Walkthrough</a></li>
+            <li><a href="#customization">Customize Studio</a></li>
+            <li><a href="#templates">300 DPI Samples</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Compliance &amp; Legal</h4>
+          <ul>
+            <li><a href="privacy.html">Privacy Policy</a></li>
+            <li><a href="terms.html">Terms of Service</a></li>
+            <li><a href="privacy.html#account-deletion">Account &amp; Data Deletion</a></li>
+            <li><a href="privacy.html#permissions">Device Permissions</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Support</h4>
+          <ul>
+            <li><a href="mailto:memozainvoicestudio@gmail.com">memozainvoicestudio@gmail.com</a></li>
+            <li><a href="#faq">Help &amp; FAQ</a></li>
+            <li><span>Android • Coming Soon on Google Play</span></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>&copy; 2026 Memoza Invoice Studio. All rights reserved.</span>
+        <span>Built for Android &amp; Cross-Device Cloud Sync</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Full-Resolution Image Zoom Lightbox -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-labelledby="lightboxCaption">
+    <div class="lightbox-box">
+      <button type="button" class="lightbox-close" id="lightboxClose" aria-label="Close Preview">&times;</button>
+      <img id="lightboxImg" src="" alt="">
+      <div class="lightbox-caption" id="lightboxCaption"></div>
+    </div>
+  </div>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>

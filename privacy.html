@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Privacy Policy — Memoza Invoice Studio</title>
+  <meta name="description" content="Official Privacy Policy and Data Safety / Account Deletion guide for Memoza Invoice Studio (com.memoza.invoice).">
+  <meta name="theme-color" content="#0b192c">
+  <link rel="icon" type="image/png" href="assets/img/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand-link">
+        <img src="assets/img/brand-logo.png" alt="Memoza Invoice Studio Logo" class="brand-logo">
+        <span>Memoza Invoice Studio</span>
+      </a>
+
+      <nav aria-label="Primary Navigation">
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="index.html#templates">Templates</a></li>
+          <li><a href="privacy.html" class="active">Privacy Policy</a></li>
+          <li><a href="terms.html">Terms of Service</a></li>
+          <li><a href="#account-deletion">Account Deletion</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="index.html" class="btn btn-secondary btn-sm">Back to Home</a>
+      </div>
+
+      <button type="button" class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Toggle Menu" aria-expanded="false">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+          <line x1="3" y1="6" x2="21" y2="6"></line>
+          <line x1="3" y1="12" x2="21" y2="12"></line>
+          <line x1="3" y1="18" x2="21" y2="18"></line>
+        </svg>
+      </button>
+    </div>
+
+    <div class="mobile-drawer" id="mobileDrawer">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="privacy.html">Privacy Policy</a></li>
+        <li><a href="terms.html">Terms of Service</a></li>
+        <li><a href="#account-deletion">Account &amp; Data Deletion</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main>
+    <section class="legal-hero">
+      <div class="container">
+        <span class="eyebrow">Google Play &amp; User Privacy</span>
+        <h1>Privacy Policy</h1>
+        <p class="legal-meta">
+          <strong>Effective Date:</strong> December 17, 2026 &nbsp;&bull;&nbsp;
+          <strong>App Package:</strong> com.memoza.invoice &nbsp;&bull;&nbsp;
+          <strong>Developer:</strong> Memoza Invoice Studio
+        </p>
+      </div>
+    </section>
+
+    <section class="legal-body">
+      <div class="container">
+        <article class="legal-card">
+          <p>
+            Memoza Invoice Studio ("we", "our", or "the App") respects your privacy and is designed so your invoices, quotations, receipts, client records, product catalog, cash book entries, and branding assets remain strictly private to you. This Privacy Policy explains what information the App processes, why it is needed, how it is protected, and how you can delete your account and data at any time.
+          </p>
+
+          <div class="legal-callout">
+            <strong>Quick Privacy Summary:</strong> You can use Memoza Invoice Studio in <strong>Guest Mode</strong> completely offline without creating an account. If you choose to sign in with Google, your account details and business records are synced solely to your private encrypted cloud workspace—never sold, shared with advertisers, or used for cross-app tracking.
+          </div>
+
+          <h2>1. Information We Process &amp; How It Is Used</h2>
+          <ul>
+            <li><strong>Guest Mode (100% Offline Local Storage):</strong> When you use the App without signing in, all invoices, quotations, clients, saved items, cash book records, logos, signatures, and settings stay exclusively in local storage on your device (Room/SQLite and private app files). We do not collect or upload this data.</li>
+            <li><strong>Optional Google Sign-In &amp; Cloud Sync:</strong> If you voluntarily choose <em>Continue with Google</em> (via Android Credential Manager and Firebase Authentication), we receive your Google Account User ID (UID), display name, and email address. This is used exclusively to authenticate your session and isolate your private business workspace in encrypted Google Cloud Firestore (<code>/users/{uid}/...</code>) so you can back up and sync records across Android and Windows devices.</li>
+            <li><strong>User-Created Business &amp; Branding Content:</strong> When Cloud Sync is active, the invoices, quotations, receipts, client contacts, product catalog, cash book entries, and branding images (logo, signature, custom stamp, payment QR image) you enter are stored in your private Firestore workspace solely for backup and multi-device restoration.</li>
+            <li><strong>Support Inquiries:</strong> If you contact us via email at <a href="mailto:memozainvoicestudio@gmail.com" style="color: var(--brand-primary); font-weight: 600;">memozainvoicestudio@gmail.com</a>, we use your email address and message content only to respond to your support request.</li>
+          </ul>
+
+          <h2 id="permissions">2. Device Permissions &amp; Hardware Access</h2>
+          <p>Memoza Invoice Studio follows Android least-privilege access principles. All hardware permissions below are optional and used only for user-initiated features:</p>
+          <ul>
+            <li><strong>Camera (<code>CAMERA</code> — Optional):</strong> Requested only when you tap the barcode scanner icon to scan product barcodes during billing or inventory entry. Barcode recognition runs strictly on-device via CameraX and Google ML Kit; camera frames or photos are never uploaded or stored on external servers.</li>
+            <li><strong>Media Selection (Android Photo Picker):</strong> When adding a business logo, custom stamp, handwritten signature image, or payment QR code, the App uses Android's zero-permission system Photo Picker so you grant access only to the specific image you pick. Legacy storage permissions (<code>READ_EXTERNAL_STORAGE</code> / <code>WRITE_EXTERNAL_STORAGE</code>) apply solely on older Android versions (Android 12 and below) for file compatibility.</li>
+            <li><strong>Notifications &amp; Boot Receiver (<code>POST_NOTIFICATIONS</code>, <code>RECEIVE_BOOT_COMPLETED</code> — Optional):</strong> Used exclusively to deliver your scheduled local payment due alerts, overdue invoice reminders, quotation follow-ups, and custom recurring bill reminders, and to reschedule those local alarms after a device restart.</li>
+            <li><strong>USB Barcode Scanners &amp; Thermal Printers:</strong> External hardware keyboards/scanners and local thermal print jobs are processed strictly locally on your device.</li>
+            <li><strong>Network Access (<code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code>):</strong> Used only when you sign in with Google, perform Firebase Cloud Sync/Restore, or tap an external sharing link.</li>
+          </ul>
+
+          <h2>3. User-Initiated Sharing (WhatsApp, Email &amp; PDF/PNG Export)</h2>
+          <p>
+            When you tap <em>Share as Photo</em>, <em>Share as PDF</em>, or send a 1-tap reminder via WhatsApp or Email, the App hands the generated file or message draft directly to the external app you selected on your device. We never automatically message your clients or access your WhatsApp or Email inbox.
+          </p>
+
+          <h2>4. Third-Party Services &amp; Zero Advertising</h2>
+          <p>
+            Memoza Invoice Studio displays <strong>zero third-party advertisements</strong> and does <strong>not</strong> include advertising SDKs, data brokers, or cross-app behavioral trackers. When Cloud Sync is enabled, core authentication and encrypted data storage are provided by <strong>Google Firebase (Authentication &amp; Cloud Firestore)</strong> under Google's enterprise security standards.
+          </p>
+
+          <h2>5. Data Security &amp; Retention</h2>
+          <p>
+            All cloud communications use HTTPS/TLS encryption in transit, and Firestore access rules strictly enforce per-user isolation so only your authenticated Google account UID can read or write your records. Local data remains on your device until you clear app data or uninstall the App. Cloud data is retained only while your account remains active or until you delete it.
+          </p>
+
+          <h2 id="account-deletion">6. Your Rights &amp; Account / Data Deletion</h2>
+          <p>You have full control over your personal and business data at all times:</p>
+          <ul>
+            <li><strong>Instant In-App Deletion (Recommended):</strong> Open <strong>Memoza Invoice Studio &rarr; Settings &rarr; App &amp; Data &rarr; Delete Account &amp; Cloud Data</strong>. Confirming this action permanently deletes your Firebase Authentication account and all synced cloud records (invoices, quotations, clients, items, cash book, and branding assets) under your user ID.</li>
+            <li><strong>Delete Local Device Data:</strong> You can reset offline data anytime inside <strong>Settings &rarr; App &amp; Data</strong> or by uninstalling the App from your device.</li>
+            <li><strong>Web / Email Deletion Request (If You Uninstalled the App):</strong> Send an email to <a href="mailto:memozainvoicestudio@gmail.com?subject=Account%20and%20Data%20Deletion%20Request" style="color: var(--brand-primary); font-weight: 600;">memozainvoicestudio@gmail.com</a> from your registered Google email address with the subject <em>"Account and Data Deletion Request"</em>. Once ownership is verified, we will permanently erase your account and all associated cloud records within <strong>7 business days</strong> and send confirmation.</li>
+          </ul>
+
+          <h2>7. Children's Privacy</h2>
+          <p>
+            Memoza Invoice Studio is a business and invoicing productivity tool and is not directed to children under 13 (or the minimum age required in your jurisdiction). We do not knowingly collect personal information from children. If you believe a child has provided personal data through Google Sign-In, please contact us so we can delete it promptly.
+          </p>
+
+          <h2>8. Changes to This Privacy Policy</h2>
+          <p>
+            We may update this Privacy Policy periodically to reflect app improvements or legal requirements. Any updates will be published on this page with an updated effective date, and material changes will be reflected inside the App.
+          </p>
+
+          <h2>9. Contact Us</h2>
+          <p>
+            If you have any questions about this Privacy Policy, Google Play Data Safety, or your privacy rights, please contact:<br>
+            <strong>Memoza Invoice Studio</strong><br>
+            Email: <a href="mailto:memozainvoicestudio@gmail.com" style="color: var(--brand-primary); font-weight: 600;">memozainvoicestudio@gmail.com</a>
+          </p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-bottom" style="border-top: 0; padding-top: 0;">
+        <span>&copy; 2026 Memoza Invoice Studio. All rights reserved.</span>
+        <div style="display: flex; gap: 20px;">
+          <a href="index.html">Home</a>
+          <a href="terms.html">Terms of Service</a>
+          <a href="mailto:memozainvoicestudio@gmail.com">memozainvoicestudio@gmail.com</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
